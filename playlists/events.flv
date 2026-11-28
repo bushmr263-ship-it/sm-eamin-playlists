@@ -1,8 +1,46 @@
 #EXTM3U
 #PLAYLIST:Events FLV
-#EXTINF:-1 tvg-name="Channel 1",Channel 1
-https://live3979.zundrixmediapipeline.com/live/channel15.flv
+#EXTINF:-1 tvg-name="Channel 2",Channel 2
+https://live3979.zundrixmediapipeline.com/live/channel1.flv
+#EXTINF:-1 tvg-name="Channel 3",Channel 3
+https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=a4d400838dc0e896b4da2467fd491139&wsABSTime=1795915385
+#EXTINF:-1 tvg-name="Channel 5",Channel 5
+https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=6922a35c6891d3a88a1a1f931cba98c7&wsABSTime=1795915616
 #EXTINF:-1 tvg-name="Channel 6",Channel 6
-https://live3979.zundrixmediapipeline.com/live/channel19.flv
+https://live3979.zundrixmediapipeline.com/live/channel8.flv
 #EXTINF:-1 tvg-name="Channel 7",Channel 7
-https://live3979.zundrixmediapipeline.com/live/channel11.flv
+https://live1.quickscoreboardz.com/live/channel67.flv?wsSecret=5e37acb49045dc0a042120cd53819b45&wsABSTime=1795915609
+#EXTINF:-1 tvg-name="Channel 8",Channel 8
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+#EXTINF:-1 tvg-name="Channel 9",Channel 9
+https://live3979.zundrixmediapipeline.com/live/channel22.flv
+#EXTINF:-1 tvg-name="Channel 10",Channel 10
+https://live1.quickscoreboardz.com/live/channel65.flv?wsSecret=95f1c580e9b0689213cb5a5552a41c64&wsABSTime=1795915195
+#EXTINF:-1 tvg-name="Channel 11",Channel 11
+https://live1.quickscoreboardz.com/live/channel64.flv?wsSecret=2b873b15fb639fb1df92c8aa74bbba0f&wsABSTime=1795915252
+#EXTINF:-1 tvg-name="Channel 21",Channel 21
+https://live3979.zundrixmediapipeline.com/live/channel19.flv
+#EXTINF:-1 tvg-name="Channel 22",Channel 22
+https://live3979.zundrixmediapipeline.com/live/channel6.flv
+#EXTINF:-1 tvg-name="Channel 24",Channel 24
+https://live3979.zundrixmediapipeline.com/live/channel13.flv
+#EXTINF:-1 tvg-name="Channel 25",Channel 25
+https://live3979.zundrixmediapipeline.com/live/channel9.flv
+#EXTINF:-1 tvg-name="Channel 26",Channel 26
+https://live3979.zundrixmediapipeline.com/live/channel7.flv
+#EXTINF:-1 tvg-name="Channel 27",Channel 27
+https://live3979.zundrixmediapipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-name="Channel 28",Channel 28
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+#EXTINF:-1 tvg-name="Channel 29",Channel 29
+https://live3979.zundrixmediapipeline.com/live/channel15.flv
+#EXTINF:-1 tvg-name="Channel 30",Channel 30
+https://live3979.zundrixmediapipeline.com/live/channel5.flv
+#EXTINF:-1 tvg-name="Channel 32",Channel 32
+https://live1.quickscoreboardz.com/live/channel22.flv?wsSecret=51553f8e8e8fd179f98d6d3126260cc5&wsABSTime=1795918856
+#EXTINF:-1 tvg-name="Channel 33",Channel 33
+https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=a579ecf9db407eaf059925b572266bf3&wsABSTime=1795922471
+#EXTINF:-1 tvg-name="Channel 34",Channel 34
+https://live1.quickscoreboardz.com/live/channel29.flv?wsSecret=32b2c93b5b5871c00db144e3d3721d96&wsABSTime=1795918891
+#EXTINF:-1 tvg-name="Channel 35",Channel 35
+https://live1.quickscoreboardz.com/live/channel33.flv?wsSecret=8d619f620a430ac0a99bc1f0dbbe1594&wsABSTime=1795922421
