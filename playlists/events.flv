@@ -1,6 +1,22 @@
 #EXTM3U
 #PLAYLIST:Events FLV
-#EXTINF:-1 tvg-name="Channel 2",Channel 2
+#EXTINF:-1 tvg-name="Channel 4",Channel 4
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+#EXTINF:-1 tvg-name="Channel 5",Channel 5
+https://live3979.zundrixmediapipeline.com/live/channel20.flv
+#EXTINF:-1 tvg-name="Channel 6",Channel 6
+https://live3979.zundrixmediapipeline.com/live/channel9.flv
+#EXTINF:-1 tvg-name="Channel 7",Channel 7
+https://live3979.zundrixmediapipeline.com/live/channel22.flv
+#EXTINF:-1 tvg-name="Channel 9",Channel 9
+https://live3979.zundrixmediapipeline.com/live/channel6.flv
+#EXTINF:-1 tvg-name="Channel 10",Channel 10
+https://live3979.zundrixmediapipeline.com/live/channel23.flv
+#EXTINF:-1 tvg-name="Channel 11",Channel 11
+https://live3979.zundrixmediapipeline.com/live/channel8.flv
+#EXTINF:-1 tvg-name="Channel 12",Channel 12
 https://live3979.zundrixmediapipeline.com/live/channel19.flv
-#EXTINF:-1 tvg-name="Channel 3",Channel 3
-https://live3979.zundrixmediapipeline.com/live/channel5.flv
+#EXTINF:-1 tvg-name="Channel 13",Channel 13
+https://live1.quickscoreboardz.com/live/channel39.flv?wsSecret=563153442767ca1112494ecf0a52070a&wsABSTime=1795998111
+#EXTINF:-1 tvg-name="Channel 14",Channel 14
+https://live1.quickscoreboardz.com/live/channel67.flv?wsSecret=e8c2b75a867426882cf6815b74a4754a&wsABSTime=1795998063
