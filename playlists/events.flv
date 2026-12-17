@@ -1,8 +1,4 @@
 #EXTM3U
 #PLAYLIST:Events FLV
 #EXTINF:-1 tvg-name="Channel 2",Channel 2
-https://live3979.zundrixmediapipeline.com/live/channel24.flv
-#EXTINF:-1 tvg-name="Channel 3",Channel 3
-https://live3979.zundrixmediapipeline.com/live/channel18.flv
-#EXTINF:-1 tvg-name="Channel 4",Channel 4
-https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=a7a551cb167e9e37a74deac5a89487c4&wsABSTime=1797484807
+https://live3979.zundrixmediapipeline.com/live/channel11.flv
