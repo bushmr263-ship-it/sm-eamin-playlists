@@ -1,6 +1,16 @@
 #EXTM3U
 #PLAYLIST:Events FLV
+#EXTINF:-1 tvg-name="Channel 4",Channel 4
+https://live3979.zundrixmediapipeline.com/live/channel21.flv
+#EXTINF:-1 tvg-name="Channel 5",Channel 5
+https://live3979.zundrixmediapipeline.com/live/channel3.flv
 #EXTINF:-1 tvg-name="Channel 6",Channel 6
-https://live3979.zundrixmediapipeline.com/live/channel22.flv
-#EXTINF:-1 tvg-name="Channel 7",Channel 7
-https://live3979.zundrixmediapipeline.com/live/channel23.flv
+https://live3979.zundrixmediapipeline.com/live/channel24.flv
+#EXTINF:-1 tvg-name="Channel 9",Channel 9
+https://live3979.zundrixmediapipeline.com/live/channel16.flv
+#EXTINF:-1 tvg-name="Channel 10",Channel 10
+https://live3979.zundrixmediapipeline.com/live/channel28.flv
+#EXTINF:-1 tvg-name="Channel 11",Channel 11
+https://live3979.zundrixmediapipeline.com/live/channel14.flv
+#EXTINF:-1 tvg-name="Channel 14",Channel 14
+https://live3979.zundrixmediapipeline.com/live/channel8.flv
