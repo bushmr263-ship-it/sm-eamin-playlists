@@ -1,4 +1,6 @@
 #EXTM3U
 #PLAYLIST:Events FLV
+#EXTINF:-1 tvg-name="Channel 4",Channel 4
+https://live1080.nyxelledgepipeline.com/live/channel22.flv
 #EXTINF:-1 tvg-name="Channel 5",Channel 5
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
+https://live1080.nyxelledgepipeline.com/live/channel3.flv
