@@ -1,6 +1,32 @@
 #EXTM3U
 #PLAYLIST:Events FLV
-#EXTINF:-1 tvg-name="Channel 4",Channel 4
-https://live1080.nyxelledgepipeline.com/live/channel22.flv
-#EXTINF:-1 tvg-name="Channel 5",Channel 5
-https://live1080.nyxelledgepipeline.com/live/channel3.flv
+#EXTINF:-1 tvg-name="Channel 6",Channel 6
+https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=bc4182844a5db12629815c32de7de465&wsABSTime=1798611946
+#EXTINF:-1 tvg-name="Channel 7",Channel 7
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
+#EXTINF:-1 tvg-name="Channel 8",Channel 8
+https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=36e8646353fd2dc75ad560c6b5027996&wsABSTime=1798611904
+#EXTINF:-1 tvg-name="Channel 9",Channel 9
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
+#EXTINF:-1 tvg-name="Channel 10",Channel 10
+https://live1080.nyxelledgepipeline.com/live/channel8.flv
+#EXTINF:-1 tvg-name="Channel 11",Channel 11
+https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=bca87f37c8ce545dda5b0dbea3b836ce&wsABSTime=1798611770
+#EXTINF:-1 tvg-name="Channel 12",Channel 12
+https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=22dfb2b275993bc51a0011a9ecea4f10&wsABSTime=1798611673
+#EXTINF:-1 tvg-name="Channel 13",Channel 13
+https://live1080.nyxelledgepipeline.com/live/channel24.flv
+#EXTINF:-1 tvg-name="Channel 14",Channel 14
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=7bfe370573c92ac0845f579dad87cbcc&wsABSTime=1798611624
+#EXTINF:-1 tvg-name="Channel 15",Channel 15
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
+#EXTINF:-1 tvg-name="Channel 17",Channel 17
+https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=d53ace91bc8c0ba1c141862079ec6534&wsABSTime=1798611958
+#EXTINF:-1 tvg-name="Channel 21",Channel 21
+https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=755cf53b818066116fd9d231fc97c742&wsABSTime=1798611838
+#EXTINF:-1 tvg-name="Channel 22",Channel 22
+https://live1.zelvarmediatransit.com/live/channel25.flv?wsSecret=e738ea07739272120109ee584af9397f&wsABSTime=1798611750
+#EXTINF:-1 tvg-name="Channel 27",Channel 27
+https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=64a25996bc6668155933be315c6119e9&wsABSTime=1798611547
+#EXTINF:-1 tvg-name="Channel 28",Channel 28
+https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=03cb52672c6752186aa4101c32859e52&wsABSTime=1798611857
